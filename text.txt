@@ -1,0 +1,2 @@
+This is content of a file
+Present outside the folder
