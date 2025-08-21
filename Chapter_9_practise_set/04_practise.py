@@ -1,0 +1,9 @@
+# A file contains a word “Donkey” multiple times. You need to write a program 
+# which replace this word with ##### by updating the same file.  
+word="Donkey"
+with open("text.txt") as f:
+    content=f.read()
+if ("Donkey" in content):
+    content=content.replace("Donkey", "######")
+    with open("text.txt", "w") as f:
+        f.write(content)

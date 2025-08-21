@@ -1,0 +1,5 @@
+Donkey is animal
+Donkey has 4 legs
+Donkey
+Monkey is mammal
+Bad
